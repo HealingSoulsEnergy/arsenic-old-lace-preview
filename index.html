@@ -1,0 +1,256 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arsenic &amp; Old Lace | Akron's Original Head Shop Since 1969</title>
+<meta name="description" content="Arsenic & Old Lace, 779 N. Main St., Akron, OH. Glass, grinders, rolling trays, tees, tapestries and more. Serving Akron since 1969. Call 330-794-7507.">
+<meta property="og:title" content="Arsenic & Old Lace, Akron OH, Since 1969">
+<meta property="og:description" content="Glass, grinders, trays, tees and good vibes at 779 N. Main St., Akron.">
+<meta property="og:image" content="green-collection.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Store",
+  "name": "Arsenic & Old Lace",
+  "foundingDate": "1969",
+  "telephone": "+1-330-794-7507",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "779 N. Main St.",
+    "addressLocality": "Akron",
+    "addressRegion": "OH",
+    "addressCountry": "US"
+  }
+}
+</script>
+<style>
+  :root{
+    --ink:#121018; --night:#1b1830; --cream:#f6ecd6; --muted:#c9bfa8;
+    --red:#e0352b; --orange:#f37a1f; --yellow:#f5c518; --green:#2fa84f; --blue:#2a6fdb; --purple:#7a3fb8; --pink:#f08bb0;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--ink);color:var(--cream);font-family:Archivo,system-ui,sans-serif;line-height:1.6}
+  a{color:inherit}
+  .rainbow{height:8px;background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--purple),var(--pink))}
+  nav{position:sticky;top:0;z-index:10;background:rgba(18,16,24,.92);backdrop-filter:blur(6px);display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;border-bottom:1px solid #2c2840}
+  nav .brand{font-family:Rye,serif;font-size:1.3rem;text-decoration:none}
+  nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+  nav ul a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted)}
+  nav ul a:hover{color:var(--yellow)}
+  .call-btn{background:var(--yellow);color:var(--ink);padding:.5rem 1rem;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
+
+  header.hero{position:relative;min-height:88vh;display:grid;place-items:center;text-align:center;padding:4rem 1.5rem;overflow:hidden;
+    background:radial-gradient(ellipse at 50% 30%,#2b2550 0%,var(--night) 45%,var(--ink) 100%)}
+  .stars{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 20px 30px,#fff8 50%,transparent 51%),radial-gradient(1px 1px at 120px 80px,#fff6 50%,transparent 51%),radial-gradient(1.5px 1.5px at 200px 150px,#fff7 50%,transparent 51%),radial-gradient(1px 1px at 60px 190px,#fff5 50%,transparent 51%);background-size:240px 220px;opacity:.7}
+  .hero-inner{position:relative;max-width:900px}
+  .planet{font-size:3rem;display:block;margin-bottom:.5rem}
+  .hero h1{font-family:Rye,serif;font-weight:400;font-size:clamp(2.6rem,8vw,5.6rem);line-height:1;margin:0;letter-spacing:.02em;text-shadow:4px 4px 0 var(--purple)}
+  .hero h1 .amp{color:var(--yellow)}
+  .tag{font-family:"Archivo Black",sans-serif;text-transform:uppercase;letter-spacing:.2em;color:var(--yellow);margin:1.2rem 0 .4rem}
+  .hero p.lead{font-size:1.25rem;color:var(--muted);max-width:640px;margin:0 auto 2rem}
+  .btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:.9rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--cream)}
+  .btn.primary{background:var(--cream);color:var(--ink)}
+  .badge{display:inline-block;margin-top:2.2rem;border:2px dashed var(--muted);border-radius:12px;padding:.7rem 1.2rem;font-family:"Archivo Black",sans-serif;font-size:.85rem;letter-spacing:.12em;color:var(--muted)}
+
+  section{padding:5rem 1.5rem}
+  .wrap{max-width:1150px;margin:0 auto}
+  h2{font-family:Rye,serif;font-weight:400;font-size:clamp(2rem,5vw,3rem);margin:0 0 .6rem}
+  .sub{color:var(--muted);max-width:680px;margin:0 0 2.5rem;font-size:1.1rem}
+
+  .about{background:var(--cream);color:var(--ink)}
+  .about .sub{color:#4b4436}
+  .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+  .about img{width:100%;border-radius:16px;box-shadow:12px 12px 0 var(--purple)}
+
+  .cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:3rem}
+  .cat{background:#201c33;border:1px solid #332e4d;border-radius:14px;padding:1.3rem}
+  .cat b{display:block;font-family:"Archivo Black",sans-serif;font-size:1.05rem;margin-bottom:.3rem}
+  .cat span{color:var(--muted);font-size:.95rem}
+  .cat:nth-child(1){border-top:5px solid var(--red)}
+  .cat:nth-child(2){border-top:5px solid var(--orange)}
+  .cat:nth-child(3){border-top:5px solid var(--yellow)}
+  .cat:nth-child(4){border-top:5px solid var(--green)}
+  .cat:nth-child(5){border-top:5px solid var(--blue)}
+  .cat:nth-child(6){border-top:5px solid var(--purple)}
+
+  .gallery{columns:3 280px;column-gap:1rem}
+  .gallery figure{margin:0 0 1rem;break-inside:avoid;position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in}
+  .gallery img{width:100%;display:block;transition:transform .4s}
+  .gallery figure:hover img{transform:scale(1.04)}
+  .gallery figcaption{position:absolute;left:.7rem;bottom:.7rem;background:rgba(18,16,24,.85);padding:.25rem .7rem;border-radius:999px;font-size:.85rem;font-weight:600}
+
+  .visit{background:var(--night)}
+  .visit-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem}
+  .info p{margin:.3rem 0 1.4rem;font-size:1.15rem}
+  .info .label{font-family:"Archivo Black",sans-serif;text-transform:uppercase;letter-spacing:.12em;font-size:.8rem;color:var(--yellow);margin:0}
+  .hours{border-collapse:collapse;width:100%;max-width:340px;font-size:1.05rem}
+  .hours td{padding:.25rem 0;border-bottom:1px dotted #3a3456}
+  .hours td:last-child{text-align:right;color:var(--muted)}
+  .map{width:100%;min-height:360px;border:0;border-radius:16px;filter:grayscale(.2)}
+  .social{display:flex;gap:.8rem;flex-wrap:wrap}
+  .social a{border:1px solid var(--muted);border-radius:999px;padding:.4rem 1rem;text-decoration:none;font-weight:600}
+
+  footer{text-align:center;padding:2.5rem 1.5rem;color:var(--muted);font-size:.9rem}
+  footer .fine{max-width:700px;margin:.8rem auto 0;font-size:.8rem;opacity:.8}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(0,0,0,.9);display:none;place-items:center;z-index:50;padding:2rem;cursor:zoom-out}
+  .lb.open{display:grid}
+  .lb img{max-width:100%;max-height:90vh;border-radius:10px}
+
+  /* age gate */
+  .gate{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at 50% 40%,#2b2550,var(--ink));display:grid;place-items:center;text-align:center;padding:2rem}
+  .gate.hidden{display:none}
+  .gate h2{font-size:clamp(2rem,6vw,3.2rem)}
+  .gate p{color:var(--muted);max-width:420px;margin:0 auto 1.8rem}
+  .gate .btns button{font:inherit;cursor:pointer}
+  .gate .no{background:transparent;color:var(--cream)}
+
+  @media (max-width:760px){
+    nav ul{display:none}
+    .about-grid,.visit-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<!-- 21+ age check -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div>
+    <span class="planet" aria-hidden="true">🪐</span>
+    <h2 id="gate-title">Welcome, Space Cadet</h2>
+    <p>This site shows smoking accessories for adults. Please confirm you are 21 or older to come aboard.</p>
+    <div class="btns">
+      <button class="btn primary" id="gate-yes">I'm 21 or older</button>
+      <button class="btn no" id="gate-no">Not yet</button>
+    </div>
+  </div>
+</div>
+
+<div class="rainbow"></div>
+<nav>
+  <a href="#top" class="brand">Arsenic &amp; Old Lace</a>
+  <ul>
+    <li><a href="#about">Our Story</a></li>
+    <li><a href="#shop">What We Carry</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul>
+  <a class="call-btn" href="tel:+13307947507">📞 330-794-7507</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="stars" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <span class="planet" aria-hidden="true">🚀</span>
+    <h1>Arsenic <span class="amp">&amp;</span> Old Lace</h1>
+    <p class="tag">Member, Planet Patrol · Since 1969</p>
+    <p class="lead">Akron's original head shop on North Main Street. Glass, grinders, rolling trays, tees and good vibes, picked by people who actually know the stuff.</p>
+    <div class="btns">
+      <a class="btn primary" href="#visit">Come See Us</a>
+      <a class="btn" href="#shop">Browse the Shelves</a>
+    </div>
+    <div class="badge">779 N. MAIN ST. · AKRON, OHIO</div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <h2>Over 55 years on North Main</h2>
+      <p class="sub">Arsenic &amp; Old Lace opened its doors in 1969, and we've been part of the Akron neighborhood ever since. Same address, same spirit, a whole lot more glass.</p>
+      <p>We're a real, walk in, talk to a human kind of shop. Come in, look around, ask questions. Whether you need a replacement bowl, a solid grinder that won't fall apart, or a one of a kind piece you won't find anywhere else, we'll help you find it.</p>
+    </div>
+    <img src="white-collection.jpg" alt="Arsenic and Old Lace tee shirts with glass pipes, rolling trays and accessories on display">
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <h2>What We Carry</h2>
+    <p class="sub">New stock comes in all the time. Here's a taste of what's on the shelves right now.</p>
+
+    <div class="cats">
+      <div class="cat"><b>Water Pipes</b><span>Beakers, bubblers and statement pieces in every color.</span></div>
+      <div class="cat"><b>Hand Pipes</b><span>Spoons, sherlocks and fun novelty shapes.</span></div>
+      <div class="cat"><b>Grinders</b><span>Sturdy aluminum grinders in a rainbow of finishes.</span></div>
+      <div class="cat"><b>Rolling Trays</b><span>Magnetic lid trays and classic designs.</span></div>
+      <div class="cat"><b>Tees &amp; Hoodies</b><span>Our famous Planet Patrol shirt plus band and retro tees.</span></div>
+      <div class="cat"><b>Ashtrays &amp; More</b><span>Ashtrays, smell proof storage, odor candles and gifts.</span></div>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <figure><img loading="lazy" src="green-collection.jpg" alt="Green glass water pipes, hand pipes and ashtrays"><figcaption>Green Room</figcaption></figure>
+      <figure><img loading="lazy" src="purple-collection.jpg" alt="Purple pipes, grinders and a dragon water pipe"><figcaption>Purple Haze</figcaption></figure>
+      <figure><img loading="lazy" src="orange-collection.jpg" alt="Orange glass pieces and novelty pipes"><figcaption>Orange Crush</figcaption></figure>
+      <figure><img loading="lazy" src="blue-collection.jpg" alt="Blue glass, hand pipes and rolling trays"><figcaption>Blue Moon</figcaption></figure>
+      <figure><img loading="lazy" src="yellow-collection.jpg" alt="Yellow novelty pipes, glass and a rolling tray"><figcaption>Mellow Yellow</figcaption></figure>
+      <figure><img loading="lazy" src="red-collection.jpg" alt="Red glass pipes and a red grinder"><figcaption>Red Alert</figcaption></figure>
+      <figure><img loading="lazy" src="pink-collection.jpg" alt="Pink iridescent glass water pipes and hand pipes with tie dye shirts"><figcaption>Pretty in Pink</figcaption></figure>
+      <figure><img loading="lazy" src="dice-water-pipe.jpg" alt="Water pipe decorated with dice"><figcaption>Roll the Dice</figcaption></figure>
+      <figure><img loading="lazy" src="grinders-rainbow.jpg" alt="Five colorful aluminum grinders"><figcaption>Grinders</figcaption></figure>
+      <figure><img loading="lazy" src="grinder-black.jpg" alt="Black four piece grinder, open"><figcaption>Heavy Duty</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-grid">
+    <div class="info">
+      <h2>Come Visit</h2>
+      <p class="label">Address</p>
+      <p>779 N. Main St.<br>Akron, OH</p>
+      <p class="label">Phone</p>
+      <p><a href="tel:+13307947507">330-794-7507</a></p>
+      <p class="label">Hours</p>
+      <!-- TODO: fill in real hours from the shop -->
+      <table class="hours">
+        <tr><td>Monday</td><td>Call for hours</td></tr>
+        <tr><td>Tuesday</td><td>Call for hours</td></tr>
+        <tr><td>Wednesday</td><td>Call for hours</td></tr>
+        <tr><td>Thursday</td><td>Call for hours</td></tr>
+        <tr><td>Friday</td><td>Call for hours</td></tr>
+        <tr><td>Saturday</td><td>Call for hours</td></tr>
+        <tr><td>Sunday</td><td>Call for hours</td></tr>
+      </table>
+      <p></p>
+      <p class="label">Follow Along</p>
+      <!-- TODO: add real Facebook / Instagram links -->
+      <div class="social">
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+    <iframe class="map" title="Map to Arsenic and Old Lace"
+      src="https://www.google.com/maps?q=779+N+Main+St,+Akron,+OH&output=embed" loading="lazy"></iframe>
+  </div>
+</section>
+
+<div class="rainbow"></div>
+<footer>
+  <div>© <span id="yr"></span> Arsenic &amp; Old Lace · 779 N. Main St., Akron, OH · 330-794-7507</div>
+  <div class="fine">Must be 21 or older to purchase. All products are sold for legal tobacco use only. In store sales only.</div>
+</footer>
+
+<div class="lb" id="lb"><img alt=""></div>
+
+<script>
+  // Age gate (remembers the answer on this device)
+  const gate = document.getElementById('gate');
+  if (localStorage.getItem('aol21') === 'yes') gate.classList.add('hidden');
+  document.getElementById('gate-yes').onclick = () => { localStorage.setItem('aol21','yes'); gate.classList.add('hidden'); };
+  document.getElementById('gate-no').onclick = () => { location.href = 'https://www.google.com'; };
+
+  // Lightbox
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
+  document.querySelectorAll('#gallery img').forEach(img => img.onclick = () => { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('open'); });
+  lb.onclick = () => lb.classList.remove('open');
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
