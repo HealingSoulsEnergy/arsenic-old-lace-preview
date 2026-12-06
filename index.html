@@ -38,6 +38,9 @@
   body{margin:0;background:var(--ink);color:var(--cream);font-family:Archivo,system-ui,sans-serif;line-height:1.6}
   a{color:inherit}
   .rainbow{height:8px;background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--purple),var(--pink))}
+  .promo{display:block;text-align:center;background:var(--yellow);color:var(--ink);text-decoration:none;padding:.6rem 1rem;font-size:1rem;line-height:1.35}
+  .promo b{font-family:"Archivo Black",sans-serif;font-weight:400}
+  .promo .promo-more{display:inline-block;margin-left:.5rem;text-decoration:underline;font-weight:600}
   nav{position:sticky;top:0;z-index:10;background:rgba(18,16,24,.92);backdrop-filter:blur(6px);display:flex;justify-content:space-between;align-items:center;padding:.8rem 1.5rem;border-bottom:1px solid #2c2840}
   nav .brand{font-family:Rye,serif;font-size:1.3rem;text-decoration:none}
   nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
@@ -149,6 +152,7 @@
 </div>
 
 <div class="rainbow"></div>
+<a class="promo" href="#visit" id="promo">🏷️ <b>30% off Sale Day</b> every 1st Saturday of the month! <span class="promo-more">See hours</span></a>
 <nav>
   <a href="#top" class="brand">Arsenic &amp; Old Lace</a>
   <ul>
@@ -318,6 +322,16 @@
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
+  // Top promo bar: shows the holiday sale until it ends, then falls back to the monthly sale day
+  (function(){
+    const p = document.getElementById('promo'), now = new Date();
+    if (now < new Date(2026, 11, 25)) {
+      p.innerHTML = '🎄 <b>Customer Appreciation Week, Dec 17 to 24: 30% off!</b> Plus 30% off Sale Day every 1st Saturday. <span class="promo-more">Holiday hours</span>';
+    } else if (now < new Date(2027, 0, 3)) {
+      p.innerHTML = '🎉 <b>Sat, Jan 2: 30% off Sale Day!</b> Closed New Year\'s Day. <span class="promo-more">Holiday hours</span>';
+    }
+  })();
+
   // Age gate (remembers the answer on this device)
   const gate = document.getElementById('gate');
   if (localStorage.getItem('aol21') === 'yes') gate.classList.add('hidden');
